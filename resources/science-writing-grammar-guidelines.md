@@ -156,7 +156,25 @@ Use precise scientific language.
 - Do not repeat a table's full content in a paragraph when the table already shows it clearly, especially with page limits.
 - Do not submit AI-made tables, figures, or diagrams.
 
-## 12. Final self-edit checklist
+## 12. Tools and support
+
+### Free grammar tools
+
+- [Grammarly](https://www.grammarly.com/) (free version)
+- [LanguageTool](https://languagetool.org/) (free version)
+- [Hemingway Editor](https://hemingwayapp.com/)
+- Google Docs / Microsoft Word spelling and grammar checker
+
+Use these tools for grammar and clarity checks. Do not let them change scientific meaning, and follow UNR/course academic integrity and AI rules.
+
+### UNR academic support
+
+- [UNR Writing & Speaking Center](https://www.unr.edu/writing-speaking-center)
+- [UNR Tutoring Center](https://www.unr.edu/tutoring-center)
+- UNR Biology Help Center (Bio Help) — check Canvas/department for schedule and location
+- Instructor/TA office hours and course SI/study groups
+
+## 13. Final self-edit checklist
 
 - [ ] Past tense used consistently.
 - [ ] Passive voice used; no personal pronouns.
