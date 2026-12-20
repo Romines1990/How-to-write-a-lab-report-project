@@ -1,6 +1,6 @@
 title: How to Write a Lab Report
 description: A UNR course for undergraduates on writing lab reports, with ESL and scientific-writing support.
-theme: jekyll-theme-cayman
+theme: jekyll-theme-dinky
 markdown: kramdown
 kramdown:
   input: GFM
