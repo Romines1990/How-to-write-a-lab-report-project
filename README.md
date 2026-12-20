@@ -78,6 +78,24 @@ The first version uses UNR BIOL 251 microbiology lab-report rubrics as examples.
 
 - [Microbiology rubric notes](rubrics/microbiology/README.md)
 
+## Student support and tools
+
+### Free grammar tools
+
+- [Grammarly](https://www.grammarly.com/) (free version)
+- [LanguageTool](https://languagetool.org/) (free version)
+- [Hemingway Editor](https://hemingwayapp.com/)
+- Google Docs / Microsoft Word spelling and grammar checker
+
+Use grammar tools for checking clarity and grammar. Do not use them to generate your report or change scientific meaning. Follow UNR and course academic integrity/AI rules.
+
+### UNR academic support
+
+- [UNR Writing & Speaking Center](https://www.unr.edu/writing-speaking-center)
+- [UNR Tutoring Center](https://www.unr.edu/tutoring-center)
+- UNR Biology Help Center (Bio Help) — check your Canvas page/department for schedule and location
+- Instructor/TA office hours and course SI/study groups
+
 ## Contributing
 
 This project is just starting. If you teach or support lab courses at UNR and want to add a rubric, example, or language support material, see [CONTRIBUTING.md](CONTRIBUTING.md).
