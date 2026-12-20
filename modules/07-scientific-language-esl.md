@@ -194,10 +194,25 @@ Edit in this order. Do not try to fix everything at once.
 
 ## 12. Getting help
 
+### Free online grammar tools
+
+These tools can help you find grammar and spelling mistakes. They do not replace your own proofreading, and they may not understand science terms or your course rules.
+
+- [Grammarly](https://www.grammarly.com/) (free version) — grammar, spelling, and punctuation checks
+- [LanguageTool](https://languagetool.org/) (free version) — grammar and spelling checks
+- [Hemingway Editor](https://hemingwayapp.com/) — helps find long or hard-to-read sentences
+- Google Docs or Microsoft Word spelling/grammar checker — basic checks
+
+**Important:** Use these tools to check your grammar and clarity. Do not use them to generate your report or change your scientific meaning. Always follow UNR and your course academic integrity/AI rules.
+
+### UNR academic support
+
 If you are a UNR student, you can also use campus support:
 
 - Your instructor or TA office hours
-- UNR Writing & Speaking Center (for feedback on clarity and organization)
-- Course tutoring or study groups
+- [UNR Writing & Speaking Center](https://www.unr.edu/writing-speaking-center) — feedback on clarity, organization, and writing
+- [UNR Tutoring Center](https://www.unr.edu/tutoring-center) — tutoring support for many courses
+- UNR Biology Help Center (Bio Help) — biology course support (check your course Canvas page or department website for current schedule/location)
+- Course tutoring, SI sessions, or study groups (if offered)
 
 Bring your rubric, your draft, and your data when you ask for help. It is easier to get useful feedback when the reader can see the assignment requirements.
